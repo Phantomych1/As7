@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 7 - jQuery</title>
+    <link rel="stylesheet" href="css/style.css">
+    
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+    <div class="main">
+        <h1>jQuery Basics</h1>
+        
+        <section class="sect">
+            <h2>Part 1: Selectors (T0 & T1)</h2>
+            <p id="t0">Check the Console (F12) for setup confirmation.</p>
+            <p class="cls">This element is selected by class.</p>
+            <div class="tag">This is selected by tag (div).</div>
+        </section>
+
+        <section class="sect">
+            <h2>Part 2: Effects (T2, T3, T4)</h2>
+            
+            <div class="group">
+                <h3>T2: Visibility</h3>
+                <p id="vis" class="text">Toggle this text.</p>
+                <button id="show" class="btn">Show</button>
+                <button id="hide" class="btn">Hide</button>
+                <button id="tog" class="btn">Toggle</button>
+            </div>
+
+            <div class="group">
+                <h3>T3: Fading</h3>
+                <div id="fade" class="box"></div>
+                <button id="fin" class="btn">Fade In</button>
+                <button id="fout" class="btn">Fade Out</button>
+            </div>
+
+            <div class="group">
+                <h3>T4: Sliding</h3>
+                <div id="slide" class="box"></div>
+                <button id="sdown" class="btn">Slide Down</button>
+                <button id="sup" class="btn">Slide Up</button>
+            </div>
+        </section>
+
+        <section class="sect">
+            <h2>Part 3: DOM & Attributes (T5, T6)</h2>
+            
+            <div class="group">
+                <h3>T5: DOM/Attr</h3>
+                <ul id="list" class="list">
+                    <li>Initial Item</li>
+                </ul>
+                <button id="add" class="btn">Add Item</button>
+                <button id="rem" class="btn">Remove Last</button>
+                <button id="attr" class="btn mainbtn">Change Link Target</button>
+                <a href="https://example.com" id="link" class="link">Original Link</a>
+            </div>
+            
+            <div class="group">
+                <h3>T6: Forms</h3>
+                <input type="text" id="input" placeholder="Type text here" class="input">
+                <p>Input Value: <span id="val"></span></p>
+                <button id="clr" class="btn">Clear Input</button>
+            </div>
+        </section>
+        
+        <section class="sect">
+            <h2>Part 4: Animations (T8, T9, T10)</h2>
+            <div class="group">
+                <h3>T8-T10: Animate</h3>
+                <div id="anim" class="box small"></div>
+                <button id="single" class="btn">Move/Resize (T8)</button>
+                <button id="seq" class="btn">Sequence (T9)</button>
+                <button id="comb" class="btn">Combined (T10)</button>
+                <button id="reset" class="btn">Reset</button>
+            </div>
+        </section>
+
+        <section class="sect wide">
+            <h2>Part 5: Image Gallery (T11)</h2>
+            
+            <div id="display" class="display">
+                <img id="mainimg" src="https://via.placeholder.com/600x400?text=Select+Image" alt="Main Image">
+            </div>
+            
+            <div id="gallery" class="gallery">
+                <div class="thumb">
+                    <img src="https://via.placeholder.com/150x100?text=IMG+1" data-full="https://images.unsplash.com/photo-1541701494587-6c2e36b57971?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Thumbnail 1">
+                </div>
+                <div class="thumb">
+                    <img src="https://via.placeholder.com/150x100?text=IMG+2" data-full="https://images.unsplash.com/photo-1550596334-7fc4b07300c1?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Thumbnail 2">
+                </div>
+                <div class="thumb">
+                    <img src="https://via.placeholder.com/150x100?text=IMG+3" data-full="https://images.unsplash.com/photo-1509741527022-7772619e07dc?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Thumbnail 3">
+                </div>
+            </div>
+            <button id="slidebtn" class="btn mainbtn">Toggle Gallery Slide</button>
+        </section>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
